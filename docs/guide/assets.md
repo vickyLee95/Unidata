@@ -44,7 +44,7 @@ const assets: Assets = unidata.assets.get(options: {
 });
 ```
 
-## Ethereum NFT
+## Ethereum NFT - Moralis Provider
 
 [Ethereum NFT](https://ethereum.org/en/nft/).
 
@@ -53,7 +53,5 @@ options.source = 'Ethereum NFT';
 ```
 
 ### Live Demo
-
-TODO
 
 <Assets :source="'Ethereum NFT'" :defaultIdentity="'0xC8b960D09C0078c18Dcbe7eB9AB9d816BcCa8944'" />
