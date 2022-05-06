@@ -32,6 +32,16 @@ class MirrorEntry extends Base {
                     };
                 });
 
+                if (!item.attachments) {
+                    item.attachments = [];
+                }
+                item.attachments.forEach((attachment: any) => {
+                    if (attachment.address) {
+                        attachment.address = this.main.utils.replaceIPFS(attachment.address);
+                    }
+                    return attachment;
+                });
+
                 return item;
             }),
         };
