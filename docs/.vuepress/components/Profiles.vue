@@ -47,8 +47,8 @@
                 </div>
             </div>
         </el-card>
-        <h5>Data:</h5>
-        <pre>{{ JSON.stringify(profiles, null, 4) }}</pre>
+        <h5>Data</h5>
+        <pre class="data">{{ JSON.stringify(profiles, null, 4) }}</pre>
     </div>
 </template>
 
