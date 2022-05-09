@@ -6,7 +6,7 @@
 You can use RSS3 API for free (no rate limit disclosed).
 :::
 
-[Ethereum NFT](https://ethereum.org/en/nft/) is a kind of token on Ethereum with a chaotic specification. They can be normalized through Unidata now.
+[Gitcoin Grants](https://gitcoin.co/grants/explorer/) allows individuals to get funding for a public goods project they are working on. Gitcoin Contributions is contributions to Gitcoin Grants.
 
 ## API
 
